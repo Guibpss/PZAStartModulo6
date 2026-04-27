@@ -1,0 +1,14 @@
+C:\Users\guilherme.santos\Documents\ESTUDOS\PZAStartExercicios\PZAStartExercicios\bin\Debug\net10.0\PZAStartExercicios.exe
+C:\Users\guilherme.santos\Documents\ESTUDOS\PZAStartExercicios\PZAStartExercicios\bin\Debug\net10.0\PZAStartExercicios.deps.json
+C:\Users\guilherme.santos\Documents\ESTUDOS\PZAStartExercicios\PZAStartExercicios\bin\Debug\net10.0\PZAStartExercicios.runtimeconfig.json
+C:\Users\guilherme.santos\Documents\ESTUDOS\PZAStartExercicios\PZAStartExercicios\bin\Debug\net10.0\PZAStartExercicios.dll
+C:\Users\guilherme.santos\Documents\ESTUDOS\PZAStartExercicios\PZAStartExercicios\bin\Debug\net10.0\PZAStartExercicios.pdb
+C:\Users\guilherme.santos\Documents\ESTUDOS\PZAStartExercicios\PZAStartExercicios\obj\Debug\net10.0\PZAStartExercicios.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\guilherme.santos\Documents\ESTUDOS\PZAStartExercicios\PZAStartExercicios\obj\Debug\net10.0\PZAStartExercicios.AssemblyInfoInputs.cache
+C:\Users\guilherme.santos\Documents\ESTUDOS\PZAStartExercicios\PZAStartExercicios\obj\Debug\net10.0\PZAStartExercicios.AssemblyInfo.cs
+C:\Users\guilherme.santos\Documents\ESTUDOS\PZAStartExercicios\PZAStartExercicios\obj\Debug\net10.0\PZAStartExercicios.csproj.CoreCompileInputs.cache
+C:\Users\guilherme.santos\Documents\ESTUDOS\PZAStartExercicios\PZAStartExercicios\obj\Debug\net10.0\PZAStartExercicios.dll
+C:\Users\guilherme.santos\Documents\ESTUDOS\PZAStartExercicios\PZAStartExercicios\obj\Debug\net10.0\refint\PZAStartExercicios.dll
+C:\Users\guilherme.santos\Documents\ESTUDOS\PZAStartExercicios\PZAStartExercicios\obj\Debug\net10.0\PZAStartExercicios.pdb
+C:\Users\guilherme.santos\Documents\ESTUDOS\PZAStartExercicios\PZAStartExercicios\obj\Debug\net10.0\PZAStartExercicios.genruntimeconfig.cache
+C:\Users\guilherme.santos\Documents\ESTUDOS\PZAStartExercicios\PZAStartExercicios\obj\Debug\net10.0\ref\PZAStartExercicios.dll
