@@ -1,1 +1,3 @@
-﻿
+﻿using PZAStartExercicios;
+
+CaixaEletronico.CaixaEletronicoMetodo();
